@@ -1,0 +1,22 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Bytecode y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Copia local de MarkItDown (se instala vía requirements.txt)
+markitdown-main/
+markitdown-main.zip
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
